@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "updatedAt": "2026-02-28T00:00:00Z",
+  "tools": [
+    {
+      "id": "websearch-tavily",
+      "name": "WebSearch (Tavily)",
+      "category": "network",
+      "enabled": false,
+      "authRef": "TAVILY_API_KEY",
+      "healthCheck": "bash -lc 'test -n \"$TAVILY_API_KEY\"'",
+      "riskLevel": "medium"
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "category": "project",
+      "enabled": true,
+      "authRef": "GH_TOKEN",
+      "healthCheck": "gh --version",
+      "riskLevel": "medium"
+    },
+    {
+      "id": "feishu",
+      "name": "Feishu",
+      "category": "project",
+      "enabled": false,
+      "authRef": "FEISHU_APP_ID/FEISHU_APP_SECRET",
+      "healthCheck": "",
+      "riskLevel": "medium"
+    },
+    {
+      "id": "codex",
+      "name": "Codex CLI",
+      "category": "dev",
+      "enabled": true,
+      "authRef": "OPENAI_API_KEY",
+      "healthCheck": "codex --help",
+      "riskLevel": "high"
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "category": "dev",
+      "enabled": false,
+      "authRef": "ANTHROPIC_API_KEY",
+      "healthCheck": "claude --help",
+      "riskLevel": "high"
+    },
+    {
+      "id": "telegram-bot",
+      "name": "Telegram Bot Channel",
+      "category": "comm",
+      "enabled": true,
+      "authRef": "config.channels.telegram.token",
+      "healthCheck": "",
+      "riskLevel": "low"
+    }
+  ]
+}

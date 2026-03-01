@@ -1,0 +1,26 @@
+# System & Logs
+.DS_Store
+*.log
+__pycache__/
+.venv/
+.env
+
+# Workspace Memory (Local Soul)
+# We ignore actual memory files so Scout doesn't inherit family secrets
+# and Core keeps them local/iCloud.
+workspace/memory/*.md
+workspace/memory/daily/*.md
+!workspace/memory/README.md
+
+# Media
+workspace/media/*
+
+# Temp
+tmp/
+.run/
+.runtime/
+b-nanobot-bridge/taskops/tasks.lock
+b-nanobot-bridge/auth/.auth.lock
+b-nanobot-bridge/auth/pending_auth.json
+b-nanobot-bridge/auth/audit_auth.jsonl
+b-nanobot-bridge/auth/rules.json

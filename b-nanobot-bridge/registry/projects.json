@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "updatedAt": "2026-02-28T00:00:00Z",
+  "dailyFocus": "Demo Assistant",
+  "projects": [
+    {
+      "id": "demo-assistant",
+      "name": "Demo Assistant",
+      "type": "automation",
+      "status": "running",
+      "lastHeartbeat": null,
+      "summary": "Reference project for collaboration workflow.",
+      "meta": {}
+    },
+    {
+      "id": "scout",
+      "name": "Scout Node",
+      "type": "edge",
+      "status": "planning",
+      "lastHeartbeat": null,
+      "summary": "Node monitoring and data collection.",
+      "meta": {
+        "node": "edge-node-1"
+      }
+    }
+  ]
+}

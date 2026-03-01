@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://b-nanobot.local/b-nanobot-bridge/auth/rules.schema.json",
+  "title": "B-nanobot Auth Rules",
+  "type": "object",
+  "required": ["version", "updatedAt", "rules"],
+  "properties": {
+    "version": {
+      "type": "integer",
+      "const": 1
+    },
+    "updatedAt": {
+      "type": "string"
+    },
+    "rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "status",
+          "scope",
+          "tool",
+          "paramsHash",
+          "sessionKey",
+          "principal",
+          "sourceRequestId",
+          "createdAt",
+          "updatedAt",
+          "createdBy"
+        ],
+        "properties": {
+          "id": {"type": "string"},
+          "status": {"type": "string", "enum": ["active", "expired", "revoked"]},
+          "scope": {"type": "string", "enum": ["session", "ttl", "always"]},
+          "tool": {"type": "string"},
+          "paramsHash": {"type": "string"},
+          "sessionKey": {"type": "string"},
+          "principal": {"type": "string"},
+          "sourceRequestId": {"type": "string"},
+          "createdAt": {"type": "string"},
+          "updatedAt": {"type": "string"},
+          "expiresAt": {
+            "anyOf": [
+              {"type": "string"},
+              {"type": "null"}
+            ]
+          },
+          "createdBy": {"type": "string"},
+          "revokedBy": {"type": "string"},
+          "revokedAt": {
+            "anyOf": [
+              {"type": "string"},
+              {"type": "null"}
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

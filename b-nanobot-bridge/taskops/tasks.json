@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "updatedAt": "2026-02-28T00:00:00Z",
+  "tasks": [
+    {
+      "id": "workflow-create-task-card",
+      "title": "Create task card from template",
+      "description": "Copy TEMPLATE-Task-Card.md and fill implementation details.",
+      "ownerType": "human",
+      "ownerId": "operator",
+      "priority": 2,
+      "difficulty": 1,
+      "status": "todo",
+      "project": "demo-assistant",
+      "source": "manual",
+      "acceptance": "Task card includes goal, scope, and validation steps.",
+      "dependsOn": [],
+      "dueAt": null,
+      "createdAt": "2026-02-28T00:00:00Z",
+      "updatedAt": "2026-02-28T00:00:00Z",
+      "startedAt": null,
+      "finishedAt": null,
+      "lastResult": "",
+      "lastError": "",
+      "lastNotifiedAt": null
+    }
+  ]
+}

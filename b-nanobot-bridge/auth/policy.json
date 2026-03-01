@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "highRiskTools": [
+    "exec"
+  ],
+  "execPolicy": {
+    "mode": "balanced",
+    "safePrefixes": [
+      "echo",
+      "pwd",
+      "whoami",
+      "date",
+      "uname",
+      "id",
+      "ls",
+      "cat",
+      "head",
+      "tail",
+      "wc",
+      "ping",
+      "git status",
+      "git log",
+      "git diff",
+      "git branch",
+      "python -V",
+      "python --version",
+      "python3 -V",
+      "python3 --version",
+      "pip --version",
+      "pip3 --version"
+    ],
+    "denyPatterns": [
+      "(^|\\s)sudo(\\s|$)",
+      "(^|\\s)rm(\\s|$)",
+      "(^|\\s)mv(\\s|$)",
+      "(^|\\s)chmod(\\s|$)",
+      "(^|\\s)chown(\\s|$)",
+      "(^|\\s)kill(\\s|$)",
+      "(^|\\s)pkill(\\s|$)",
+      "(^|\\s)shutdown(\\s|$)",
+      "(^|\\s)reboot(\\s|$)",
+      "(^|\\s)launchctl(\\s|$)",
+      "(^|\\s)systemctl(\\s|$)"
+    ]
+  },
+  "approvers": {
+    "enabled": false,
+    "allowFrom": []
+  },
+  "resume": {
+    "enabled": true
+  },
+  "revokeDenyTtlS": 120
+}

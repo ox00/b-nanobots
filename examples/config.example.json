@@ -1,0 +1,19 @@
+{
+  "providers": {
+    "litellm": {
+      "apiKey": "YOUR_API_KEY",
+      "baseUrl": "https://api.openai.com/v1"
+    }
+  },
+  "channels": {
+    "telegram": {
+      "enabled": false,
+      "token": "YOUR_TELEGRAM_BOT_TOKEN"
+    }
+  },
+  "gateway": {
+    "host": "0.0.0.0",
+    "port": 18790,
+    "statusToken": "GENERATE_A_RANDOM_TOKEN"
+  }
+}
